@@ -32,9 +32,3 @@
 
 | <img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api?username=tall1on&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="tall1on's github stats" /> | <img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api/top-langs/?username=tall1on&layout=compact&theme=github_dark&hide_border=true&hide=lua" /> |
 | ------------- | ------------- |
-
-#### ⚡Top Repositories
-
-| <a href="https://github.com/tall1on/ExaGameBooster"><img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api/pin/?username=tall1on&repo=ExaGameBooster&theme=github_dark&hide_border=true" /></a> | <a href="https://github.com/tall1on/roguecord"><img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api/pin/?username=tall1on&repo=roguecord&theme=github_dark&hide_border=true" /></a> |
-| ------------- | ------------- |
-| <a href="https://github.com/tall1on/extDB-RS"><img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api/pin/?username=tall1on&repo=extDB-RS&theme=github_dark&hide_border=true" /></a> | <a href="https://github.com/tall1on/clubify"><img align="center" src="https://github-readme-stats-two-ashen-12.vercel.app/api/pin/?username=tall1on&repo=clubify&theme=github_dark&hide_border=true" /></a> |
